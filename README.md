@@ -93,27 +93,33 @@ The proposed BOOST-SPF method is evaluated on four datasets covering grayscale, 
 ## 🖼️ Visual Outputs
 
 <p align="center">
-  <em><b>Figure 3:</b> Visual comparison on Plane image (12STI).</em>
+  <em><b>Figure 3:</b> Visual comparison on Plane image (12STI) at noise density <i>d</i> = 0.6.</em>
   <br>
   <img src="results/figs_png/fig_plane.png" width="90%" alt="Visual comparison on Plane image" />
 </p>
 
+<br>
+
 <p align="center">
-  <em><b>Figure 4:</b> Visual comparison on Man image (BSD68).</em>
+  <em><b>Figure 4:</b> Visual comparison on Man image (BSD68) at noise density <i>d</i> = 0.8.</em>
   <br>
   <img src="results/figs_png/fig_man.png" width="90%" alt="Visual comparison on Man image" />
 </p>
 
+<br>
+
 <p align="center">
-  <em><b>Figure 5:</b> Visual comparison on Window image (McMaster).</em>
+  <em><b>Figure 5:</b> Visual comparison on Window image (McMaster) at noise density <i>d</i> = 0.8.</em>
   <br>
   <img src="results/figs_png/fig_window.png" width="90%" alt="Visual comparison on Window image" />
 </p>
 
+<br>
+
 <p align="center">
-  <em><b>Figure 6:</b> Visual comparison on Chest CT image (Medical).</em>
+  <em><b>Figure 6:</b> Visual comparison on Chest CT image (Medical) at noise density <i>d</i> = 0.6.</em>
   <br>
-  <img src="results/figs_png/fig_chest.png" width="90%" alt="Visual comparison on Chest image" />
+  <img src="results/figs_png/fig_chest.png" width="90%" alt="Visual comparison on Chest CT image" />
 </p>
 
 ---
