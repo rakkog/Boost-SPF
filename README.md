@@ -85,7 +85,7 @@ The proposed BOOST-SPF method is evaluated on four datasets covering grayscale, 
 <p align="center">
   <em><b>Table 5:</b> Average runtime on 12STI and BSD68 datasets (in seconds).</em>
   <br>
-  <img src="results/tables/table_time.png" width="90%" alt="Average computational cost of base and boosted denoising methods for the 12STI and BSD68 datasets (in seconds)" />
+  <img src="results/tables/table_time.png" width="70%" alt="Average computational cost of base and boosted denoising methods for the 12STI and BSD68 datasets (in seconds)" />
 </p>
 
 ---
