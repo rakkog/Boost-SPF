@@ -2,7 +2,7 @@
 
 # BOOST-SPF: A Differential Operator-Based Boosting Method for Salt-and-Pepper Noise Filters
 
-[![Paper](https://img.shields.io/badge/ScienceDirect-Signal%20Processing%3A%20Image%20Communication-orange)](https://www.sciencedirect.com/science/article/pii/S0923596526003413)
+[![Journal](https://img.shields.io/badge/ScienceDirect-Signal%20Processing%3A%20Image%20Communication-orange)](https://www.sciencedirect.com/science/article/pii/S0923596526003413)
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.image.2026.117818-blue)](https://doi.org/10.1016/j.image.2026.117818)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
