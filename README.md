@@ -85,14 +85,14 @@ BOOST-SPF operates as a two-stage post-processing boosting framework. Below are 
 
 ```text
 Boost-SPF/
-├── datasets/                    # Benchmark datasets used in the study
+├── datasets/                    # 4 benchmark datasets
 │   ├── 12STI/                  
 │   ├── BSD68/                   
 │   ├── McMaster/                
 │   └── Medical/                 
 ├── results/
 |   ├── figs_pdf/                # High-resolution vector PDF versions of all 12 figures
-│   ├── figs_png/                # 12 figures in PNG (fig_method1, fig_method2 + 10 output comparisons)
+│   ├── figs_png/                # 12 figures in PNG format (2 methodology, 10 visual outputs)
 │   └── tables/                  # 12 quantitative comparison tables (PNG)
 ├── CITATION.cff
 ├── LICENSE
