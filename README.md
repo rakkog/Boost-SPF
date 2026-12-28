@@ -29,7 +29,7 @@ This paper introduces **BOOST-SPF**, a model-free mathematical framework designe
 
 ## 🧠 Methodology
 
-BOOST-SPF operates as a two-stage post-processing boosting framework. Below are the two core schematics illustrating the workflow and differential operator refinement mechanism:
+BOOST-SPF operates as a two-stage post-processing boosting framework. Below are its overview and flowchart:
 
 <p align="center">
   <img src="results/figs_png/fig_method1.png" width="85%" alt="BOOST-SPF Framework Stage 1" />
