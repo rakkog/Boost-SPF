@@ -16,7 +16,7 @@
 
 - **Model-Free & Training-Free:** Requires no additional training or large datasets — directly attaches as a refinement stage to any existing salt-and-pepper denoising filter (from classical median filters to deep learning models).
 - **Two-Stage Refinement:** Combines an initial denoised estimate with **approximate differential operators** and informative pixels identified via a binary noise mask.
-- **Robust Under Extreme Noise:** Delivers systematic PSNR/SSIM gains across low, moderate, and extreme salt-and-pepper noise densities.
+- **Robust Under Extreme Noise:** Delivers systematic PSNR/SSIM/MS-SSIM gains across low, moderate, and extreme salt-and-pepper noise densities.
 - **Lightweight & Interpretable:** Adds minimal, predictable computational overhead across diverse baseline methods.
 
 ---
