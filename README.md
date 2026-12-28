@@ -92,6 +92,39 @@ The proposed BOOST-SPF method is evaluated on four datasets covering grayscale, 
 
 ---
 
+---
+
+## 🖼️ Visual Outputs
+
+<p align="center">
+  <em><b>Figure 3:</b> Visual comparison on Plane image (12STI).</em>
+  <br>
+  <img src="results/figs_png/fig_plane.png" width="90%" alt="Visual comparison on Plane image" />
+</p>
+
+<p align="center">
+  <em><b>Figure 4:</b> Visual comparison on Man image (BSD68).</em>
+  <br>
+  <img src="results/figs_png/fig_man.png" width="90%" alt="Visual comparison on Man image" />
+</p>
+
+<p align="center">
+  <em><b>Figure 6:</b> Visual comparison on Window image (McMaster).</em>
+  <br>
+  <img src="results/figs_png/fig_window.png" width="90%" alt="Visual comparison on Window image" />
+</p>
+
+<p align="center">
+  <em><b>Figure 5:</b> Visual comparison on Chest image (Medical).</em>
+  <br>
+  <img src="results/figs_png/fig_chest.png" width="90%" alt="Visual comparison on Chest image" />
+</p>
+
+
+*(Additional PNG figures are available in [`HERE`](results/figs_png), and PDF versions are in [`HERE`](results/figs_pdf).)*
+
+---
+
 ## 📂 Repository Structure
 
 ```text
