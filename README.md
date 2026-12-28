@@ -105,13 +105,13 @@ The proposed BOOST-SPF method is evaluated on four datasets covering grayscale, 
 </p>
 
 <p align="center">
-  <em><b>Figure 6:</b> Visual comparison on Window image (McMaster).</em>
+  <em><b>Figure 5:</b> Visual comparison on Window image (McMaster).</em>
   <br>
   <img src="results/figs_png/fig_window.png" width="90%" alt="Visual comparison on Window image" />
 </p>
 
 <p align="center">
-  <em><b>Figure 5:</b> Visual comparison on Chest CT image (Medical).</em>
+  <em><b>Figure 6:</b> Visual comparison on Chest CT image (Medical).</em>
   <br>
   <img src="results/figs_png/fig_chest.png" width="90%" alt="Visual comparison on Chest image" />
 </p>
