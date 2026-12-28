@@ -45,6 +45,17 @@ BOOST-SPF operates as a two-stage post-processing boosting framework. Below are 
 
 ---
 
+## 📁 Datasets
+
+The proposed BOOST-SPF method is evaluated on four datasets covering grayscale, color, and medical images:
+
+- **12STI:** 12 grayscale images of 512 × 512 pixels.
+- **[BSD68](https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/bsds/):** 68 grayscale images of 321 × 481 or 481 × 321 pixels.
+- **[McMaster](https://www4.comp.polyu.edu.hk/~cslzhang/CDM_Dataset.htm):** 18 RGB color images of 500 × 500 pixels.
+- **Medical:** 16 medical images of varying resolutions.
+
+---
+
 ## 📊 Quantitative Results
 
 <p align="center">
