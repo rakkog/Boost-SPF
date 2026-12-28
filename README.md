@@ -91,7 +91,7 @@ Boost-SPF/
 │   ├── McMaster/                # 18 RGB color images (500×500)
 │   └── Medical/                 # 16 medical images (varying resolutions)
 ├── results/
-|   ├── figs_pdf/                # High-resolution vector PDF versions of all 12 figures
+│   ├── figs_pdf/                # High-resolution vector PDF versions of all 12 figures
 │   ├── figs_png/                # 12 figures in PNG format (2 methodology, 10 visual outputs)
 │   └── tables/                  # 12 quantitative comparison tables (PNG)
 ├── CITATION.cff
