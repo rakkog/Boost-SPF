@@ -55,8 +55,9 @@ Boost-SPF/
 │   ├── McMaster/                
 │   └── Medical/                 
 ├── results/
+|   ├── figs_pdf/                # High-resolution vector PDF versions of all 12 figures
 │   ├── figs_png/                # 12 figures in PNG (fig_method1, fig_method2 + 10 output comparisons)
-│   ├── figs_pdf/                # High-resolution vector PDF versions of all 12 figures
 │   └── tables/                  # 12 quantitative comparison tables (PNG)
+├── CITATION.cff
 ├── LICENSE
 └── README.md
