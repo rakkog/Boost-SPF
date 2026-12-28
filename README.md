@@ -88,8 +88,6 @@ The proposed BOOST-SPF method is evaluated on four datasets covering grayscale, 
   <img src="results/tables/table_time.png" width="90%" alt="Average computational cost of base and boosted denoising methods for the 12STI and BSD68 datasets (in seconds)" />
 </p>
 
-*(Additional tables are available in [`HERE`](results/tables).)*
-
 ---
 
 ## 🖼️ Visual Outputs
@@ -117,9 +115,6 @@ The proposed BOOST-SPF method is evaluated on four datasets covering grayscale, 
   <br>
   <img src="results/figs_png/fig_chest.png" width="90%" alt="Visual comparison on Chest image" />
 </p>
-
-
-*(Additional PNG figures are available in [`HERE`](results/figs_png), and PDF versions are in [`HERE`](results/figs_pdf).)*
 
 ---
 
