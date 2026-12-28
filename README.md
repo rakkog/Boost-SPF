@@ -86,10 +86,10 @@ BOOST-SPF operates as a two-stage post-processing boosting framework. Below are 
 ```text
 Boost-SPF/
 ├── datasets/                    # 4 benchmark datasets
-│   ├── 12STI/                  
-│   ├── BSD68/                   
-│   ├── McMaster/                
-│   └── Medical/                 
+│   ├── 12STI/                   # 12 grayscale images (512×512)
+│   ├── BSD68/                   # 68 grayscale images (321×481 or 481×321)
+│   ├── McMaster/                # 18 RGB color images (500×500)
+│   └── Medical/                 # 16 medical images (varying resolutions)
 ├── results/
 |   ├── figs_pdf/                # High-resolution vector PDF versions of all 12 figures
 │   ├── figs_png/                # 12 figures in PNG format (2 methodology, 10 visual outputs)
