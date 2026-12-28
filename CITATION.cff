@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the following article."
+title: "BOOST-SPF: A differential operator-based boosting method for salt-and-pepper noise filters"
+authors:
+  - family-names: "Karadag"
+    given-names: "Gokceana"
+  - family-names: "Tunga"
+    given-names: "Burcu"
+  - family-names: "Kiris"
+    given-names: "Ahmet"
+preferred-citation:
+  type: article
+  title: "BOOST-SPF: A differential operator-based boosting method for salt-and-pepper noise filters"
+  authors:
+    - family-names: "Karadag"
+      given-names: "Gokceana"
+    - family-names: "Tunga"
+      given-names: "Burcu"
+    - family-names: "Kiris"
+      given-names: "Ahmet"
+  journal: "Signal Processing: Image Communication"
+  volume: 151
+  pages: "117818"
+  year: 2027
+  doi: "10.1016/j.image.2026.117818"
+  issn: "0923-5965"
+  url: "https://www.sciencedirect.com/science/article/pii/S0923596526003413"
