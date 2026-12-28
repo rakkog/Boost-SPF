@@ -45,32 +45,36 @@ BOOST-SPF operates as a two-stage post-processing boosting framework. Below are 
 
 ---
 
----
-
 ## 📊 Quantitative Results
 
 <p align="center">
-  <img src="results/tables/table_12sti.png" width="90%" alt="Average performance of BOOST-SPF for the 12STI dataset" />
-  <br>
   <em><b>Table 1:</b> Average performance of BOOST-SPF for the 12STI dataset.</em>
+  <br>
+  <img src="results/tables/table_12sti.png" width="90%" alt="Average performance of BOOST-SPF for the 12STI dataset" />
 </p>
 
 <p align="center">
-  <img src="results/tables/table_bsd68.png" width="90%" alt="Average performance of BOOST-SPF for the BSD68 dataset" />
-  <br>
   <em><b>Table 2:</b> Average performance of BOOST-SPF for the BSD68 dataset.</em>
+  <br>
+  <img src="results/tables/table_bsd68.png" width="90%" alt="Average performance of BOOST-SPF for the BSD68 dataset" />
 </p>
 
 <p align="center">
-  <img src="results/tables/table_mcmaster.png" width="90%" alt="Average performance of BOOST-SPF for the McMaster dataset" />
-  <br>
   <em><b>Table 3:</b> Average performance of BOOST-SPF for the McMaster dataset.</em>
+  <br>
+  <img src="results/tables/table_mcmaster.png" width="90%" alt="Average performance of BOOST-SPF for the McMaster dataset" />
 </p>
 
 <p align="center">
-  <img src="results/tables/table_medical.png" width="90%" alt="Average performance of BOOST-SPF for the Medical dataset" />
-  <br>
   <em><b>Table 4:</b> Average performance of BOOST-SPF for the Medical dataset.</em>
+  <br>
+  <img src="results/tables/table_med.png" width="90%" alt="Average performance of BOOST-SPF for the Medical dataset" />
+</p>
+
+<p align="center">
+  <em><b>Table 5:</b> Average computational cost of base and boosted denoising methods for the 12STI and BSD68 datasets (in seconds).</em>
+  <br>
+  <img src="results/tables/table_time.png" width="90%" alt="Average computational cost of base and boosted denoising methods for the 12STI and BSD68 datasets (in seconds)" />
 </p>
 
 *(Additional tables are available in [`results/tables`](results/tables).)*
