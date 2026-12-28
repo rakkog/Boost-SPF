@@ -6,7 +6,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.image.2026.117818-blue?style=flat-square)](https://doi.org/10.1016/j.image.2026.117818)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-[📊 Quantitative Tables](rakkog/Boost-SPF/results/tables) · [🖼️ Visual Outputs](rakkog/Boost-SPF/results/figs_png) · [📝 Citation](#-citation)
+[📊 Quantitative Tables](results/tables) · [🖼️ Visual Outputs](results/figs_png) · [📝 Citation](#-citation)
 
 </div>
 
@@ -14,10 +14,10 @@
 
 ## ✨ Key Highlights
 
-* **Model-Free & Training-Free:** Requires no additional training or large datasets — directly attaches as a refinement stage to any existing salt-and-pepper denoising filter (from classical median filters to deep learning models).
-* **Two-Stage Refinement:** Combines an initial denoised estimate with **approximate differential operators** and informative pixels identified via a binary noise mask.
-* **Robust Under Extreme Noise:** Delivers systematic PSNR/SSIM gains across low, moderate, and extreme salt-and-pepper noise densities.
-* **Lightweight & Interpretable:** Adds minimal, predictable computational overhead across diverse baseline methods.
+- **Model-Free & Training-Free:** Requires no additional training or large datasets — directly attaches as a refinement stage to any existing salt-and-pepper denoising filter (from classical median filters to deep learning models).
+- **Two-Stage Refinement:** Combines an initial denoised estimate with **approximate differential operators** and informative pixels identified via a binary noise mask.
+- **Robust Under Extreme Noise:** Delivers systematic PSNR/SSIM gains across low, moderate, and extreme salt-and-pepper noise densities.
+- **Lightweight & Interpretable:** Adds minimal, predictable computational overhead across diverse baseline methods.
 
 ---
 
