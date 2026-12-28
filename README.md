@@ -77,7 +77,7 @@ BOOST-SPF operates as a two-stage post-processing boosting framework. Below are 
   <img src="results/tables/table_time.png" width="90%" alt="Average computational cost of base and boosted denoising methods for the 12STI and BSD68 datasets (in seconds)" />
 </p>
 
-*(Additional tables are available in [`results/tables`](results/tables).)*
+*(Additional tables are available in [`HERE`](results/tables).)*
 
 ---
 
