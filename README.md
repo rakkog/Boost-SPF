@@ -129,10 +129,10 @@ The proposed BOOST-SPF method is evaluated on four datasets covering grayscale, 
 ```text
 Boost-SPF/
 ├── datasets/                    # 4 benchmark datasets
-│   ├── 12STI/                   # 12 grayscale images (512×512)
-│   ├── BSD68/                   # 68 grayscale images (321×481 or 481×321)
-│   ├── McMaster/                # 18 RGB color images (500×500)
-│   └── Medical/                 # 16 medical images (varying resolutions)
+│   ├── 12STI/                  
+│   ├── BSD68/                   
+│   ├── McMaster/                
+│   └── Medical/                 
 ├── results/
 │   ├── figs_pdf/                # High-resolution vector PDF versions of all 12 figures
 │   ├── figs_png/                # 12 figures in PNG format (2 methodology, 10 visual outputs)
