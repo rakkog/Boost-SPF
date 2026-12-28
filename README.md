@@ -6,7 +6,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.image.2026.117818-blue?style=flat-square)](https://doi.org/10.1016/j.image.2026.117818)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-[📄 Read Paper (ScienceDirect)](https://www.sciencedirect.com/science/article/pii/S0923596526003413) · [📊 Quantitative Tables](Boost-SPF/results/tables) · [🖼️ Visual Outputs](Boost-SPF/results/figs_png) · [📝 Citation](#-citation)
+[📊 Quantitative Tables](rakkog/Boost-SPF/results/tables) · [🖼️ Visual Outputs](rakkog/Boost-SPF/results/figs_png) · [📝 Citation](#-citation)
 
 </div>
 
