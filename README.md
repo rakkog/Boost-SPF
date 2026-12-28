@@ -6,10 +6,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.image.2026.117818-blue?style=flat-square)](https://doi.org/10.1016/j.image.2026.117818)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-**Gokceana Karadag**, **Burcu Tunga**, **Ahmet Kiris**  
-*Istanbul Technical University (İTÜ)*
-
-[📄 Read Paper (ScienceDirect)](https://www.sciencedirect.com/science/article/pii/S0923596526003413) · [📊 Quantitative Tables](#-quantitative-results) · [🖼️ Visual Outputs](#-visual-comparisons) · [📝 Citation](#-citation)
+[📄 Read Paper (ScienceDirect)](https://www.sciencedirect.com/science/article/pii/S0923596526003413) · [📊 Quantitative Tables](Boost-SPF/results/tables) · [🖼️ Visual Outputs](Boost-SPF/results/figs_png) · [📝 Citation](#-citation)
 
 </div>
 
@@ -29,11 +26,15 @@
 BOOST-SPF operates as a two-stage post-processing boosting framework. Below are the two core schematics illustrating the workflow and differential operator refinement mechanism:
 
 <p align="center">
-  <img src="results/figs_png/fig_method1.png" width="48%" alt="BOOST-SPF Framework Stage 1" />
-  &nbsp;&nbsp;
-  <img src="results/figs_png/fig_method2.png" width="48%" alt="BOOST-SPF Framework Stage 2" />
+  <img src="results/figs_png/fig_method1.png" width="85%" alt="BOOST-SPF Framework Stage 1" />
   <br>
-  <em><b>Figure 1 (left):</b> Overall pipeline of the proposed BOOST-SPF framework. &nbsp;|&nbsp; <b>Figure 2 (right):</b> Differential operator-based refinement process using the binary noise mask.</em>
+  <em><b>Figure 1:</b> Overall pipeline of the proposed BOOST-SPF framework.</em>
+</p>
+
+<p align="center">
+  <img src="results/figs_png/fig_method2.png" width="85%" alt="BOOST-SPF Framework Stage 2" />
+  <br>
+  <em><b>Figure 2:</b> Differential operator-based refinement process using the binary noise mask.</em>
 </p>
 
 ---
