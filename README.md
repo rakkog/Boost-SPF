@@ -21,6 +21,12 @@
 
 ---
 
+## 📌 Abstract
+
+This paper introduces **BOOST-SPF**, a model-free mathematical framework designed to enhance salt-and-pepper noise removal methods, ranging from median-based filters to deep learning architectures. The framework operates in two stages: an existing denoising method first produces an initial estimate, which is then refined using approximate differential operators and informative pixels identified through a binary noise mask. Extensive experiments on four datasets comprising grayscale, color, and medical images demonstrate that BOOST-SPF provides systematic performance gains across all noise densities. Notably, the framework enables traditional filters to achieve results competitive with state-of-the-art methods while exhibiting strong robustness under extreme noise conditions. By delivering consistent gains across diverse denoising approaches and noise levels, BOOST-SPF offers a robust, lightweight, and adaptable solution for high-fidelity image restoration. The framework requires neither additional training nor large training datasets and provides an interpretable, computationally efficient refinement step with relatively stable processing overhead across baseline methods.
+
+---
+
 ## 🧠 Methodology
 
 BOOST-SPF operates as a two-stage post-processing boosting framework. Below are the two core schematics illustrating the workflow and differential operator refinement mechanism:
@@ -39,21 +45,15 @@ BOOST-SPF operates as a two-stage post-processing boosting framework. Below are 
 
 ---
 
-## 📌 Abstract
-
-This paper introduces **BOOST-SPF**, a model-free mathematical framework designed to enhance salt-and-pepper noise removal methods, ranging from median-based filters to deep learning architectures. The framework operates in two stages: an existing denoising method first produces an initial estimate, which is then refined using approximate differential operators and informative pixels identified through a binary noise mask. Extensive experiments on four datasets comprising grayscale, color, and medical images demonstrate that BOOST-SPF provides systematic performance gains across all noise densities. Notably, the framework enables traditional filters to achieve results competitive with state-of-the-art methods while exhibiting strong robustness under extreme noise conditions. By delivering consistent gains across diverse denoising approaches and noise levels, BOOST-SPF offers a robust, lightweight, and adaptable solution for high-fidelity image restoration. The framework requires neither additional training nor large training datasets and provides an interpretable, computationally efficient refinement step with relatively stable processing overhead across baseline methods.
-
----
-
 ## 📂 Repository Structure
 
 ```text
 Boost-SPF/
 ├── datasets/                    # Benchmark datasets used in the study
-│   ├── 12sti/                   # 12 Standard Test Images (Grayscale)
-│   ├── bsd68/                   # Berkeley Segmentation Dataset (68 images)
-│   ├── mcmaster/                # McMaster Color Image Dataset
-│   └── medical/                 # Medical Image Dataset
+│   ├── 12STI/                  
+│   ├── BSD68/                   
+│   ├── McMaster/                
+│   └── Medical/                 
 ├── results/
 │   ├── figs_png/                # 12 figures in PNG (fig_method1, fig_method2 + 10 output comparisons)
 │   ├── figs_pdf/                # High-resolution vector PDF versions of all 12 figures
