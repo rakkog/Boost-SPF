@@ -6,7 +6,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.image.2026.117818-blue?style=flat-square)](https://doi.org/10.1016/j.image.2026.117818)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-[📊 Quantitative Tables](results/tables) · [🖼️ Visual Outputs](results/figs_png) · [📝 Citation](#-citation)
+[📊 Quantitative Tables](results/tables) · [🖼️ Visual Outputs](results/figs_png) · [📝 Citation](CITATION.cff)
 
 </div>
 
