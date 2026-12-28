@@ -28,13 +28,13 @@ BOOST-SPF operates as a two-stage post-processing boosting framework. Below are 
 <p align="center">
   <img src="results/figs_png/fig_method1.png" width="85%" alt="BOOST-SPF Framework Stage 1" />
   <br>
-  <em><b>Figure 1:</b> Overall pipeline of the proposed BOOST-SPF framework.</em>
+  <em><b>Figure 1:</b> Overview of the proposed BOOST-SPF framework.</em>
 </p>
 
 <p align="center">
   <img src="results/figs_png/fig_method2.png" width="85%" alt="BOOST-SPF Framework Stage 2" />
   <br>
-  <em><b>Figure 2:</b> Differential operator-based refinement process using the binary noise mask.</em>
+  <em><b>Figure 2:</b> Flowchart of the proposed BOOST-SPF method.</em>
 </p>
 
 ---
