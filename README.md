@@ -68,7 +68,7 @@ BOOST-SPF operates as a two-stage post-processing boosting framework. Below are 
 <p align="center">
   <em><b>Table 4:</b> Average performance of BOOST-SPF for the Medical dataset.</em>
   <br>
-  <img src="results/tables/table_med.png" width="90%" alt="Average performance of BOOST-SPF for the Medical dataset" />
+  <img src="results/tables/table_medical.png" width="90%" alt="Average performance of BOOST-SPF for the Medical dataset" />
 </p>
 
 <p align="center">
